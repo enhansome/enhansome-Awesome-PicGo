@@ -1014,7 +1014,7 @@
             "open_issues": 5,
             "owner": "hellodk34",
             "repo": "picgo-plugin-lankong",
-            "stars": 163,
+            "stars": 164,
             "topics": [
               "picgo",
               "picgo-plugin",
@@ -1037,10 +1037,10 @@
             "language": "Blade",
             "license": "GPL-3.0",
             "last_commit": "2026-02-14T03:51:20Z",
-            "open_issues": 165,
+            "open_issues": 166,
             "owner": "lsky-org",
             "repo": "lsky-pro",
-            "stars": 4702,
+            "stars": 4703,
             "topics": [
               "cloud",
               "image-store",
@@ -1089,10 +1089,10 @@
             "language": "Blade",
             "license": "GPL-3.0",
             "last_commit": "2026-02-14T03:51:20Z",
-            "open_issues": 165,
+            "open_issues": 166,
             "owner": "lsky-org",
             "repo": "lsky-pro",
-            "stars": 4702,
+            "stars": 4703,
             "topics": [
               "cloud",
               "image-store",
@@ -1232,7 +1232,7 @@
             "open_issues": 262,
             "owner": "GoogleChromeLabs",
             "repo": "squoosh",
-            "stars": 26239,
+            "stars": 26241,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:10.097Z"
@@ -1479,10 +1479,10 @@
             "language": "Blade",
             "license": "GPL-3.0",
             "last_commit": "2026-02-14T03:51:20Z",
-            "open_issues": 165,
+            "open_issues": 166,
             "owner": "lsky-org",
             "repo": "lsky-pro",
-            "stars": 4702,
+            "stars": 4703,
             "topics": [
               "cloud",
               "image-store",
@@ -1623,7 +1623,7 @@
             "id": 143975804,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-28T13:04:23Z",
+            "last_commit": "2026-11-29T14:55:21Z",
             "open_issues": 17,
             "owner": "LycheeOrg",
             "repo": "Lychee",
@@ -1763,7 +1763,7 @@
             "open_issues": 24,
             "owner": "cf-pages",
             "repo": "Telegraph-Image",
-            "stars": 4704,
+            "stars": 4707,
             "topics": [
               "cloudflare",
               "cloudflare-pages",
@@ -1817,7 +1817,7 @@
             "open_issues": 24,
             "owner": "cf-pages",
             "repo": "Telegraph-Image",
-            "stars": 4704,
+            "stars": 4707,
             "topics": [
               "cloudflare",
               "cloudflare-pages",
@@ -2623,7 +2623,7 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2024-11-28T05:52:51Z",
-            "open_issues": 78,
+            "open_issues": 79,
             "owner": "renmu123",
             "repo": "obsidian-image-auto-upload-plugin",
             "stars": 479,
@@ -2720,11 +2720,11 @@
             "id": 584656916,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T09:48:24Z",
+            "last_commit": "2026-11-29T14:26:35Z",
             "open_issues": 9,
             "owner": "Kuingsmile",
             "repo": "PicList",
-            "stars": 3802,
+            "stars": 3806,
             "topics": [
               "alioss",
               "electron",
@@ -2802,7 +2802,7 @@
             "open_issues": 5,
             "owner": "Kuingsmile",
             "repo": "PicHoro",
-            "stars": 1018,
+            "stars": 1017,
             "topics": [
               "alist",
               "aliyun-oss",
@@ -2828,7 +2828,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:47:08.740Z",
+    "last_updated": "2026-11-29T15:49:14.258Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome projects using PicGo.",
@@ -2840,7 +2840,7 @@
       "open_issues": 1,
       "owner": "PicGo",
       "repo": "Awesome-PicGo",
-      "stars": 1730,
+      "stars": 1731,
       "topics": [
         "awesome",
         "awesome-list",
