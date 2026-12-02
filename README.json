@@ -329,7 +329,7 @@
         {
           "node_type": "item",
           "title": "picgo-plugin-watermark",
-          "description": "A plugin for watermarking pictures. 【GUI v2.2.0+】 :x: :white_check_mark:",
+          "description": "A plugin for watermarking pictures. [GUI v2.2.0+] :x: :white_check_mark:",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -350,7 +350,7 @@
         {
           "node_type": "item",
           "title": "picgo-plugin-quick-capture",
-          "description": "A plugin for quickly capture screenshot && uploading. 【GUI v2.2.0+】 :x: :white_check_mark:",
+          "description": "A plugin for quickly capture screenshot && uploading. [GUI v2.2.0+] :x: :white_check_mark:",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -980,7 +980,7 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-04-05T05:21:46Z",
-            "open_issues": 176,
+            "open_issues": 177,
             "owner": "phachon",
             "repo": "mm-wiki",
             "stars": 3781,
@@ -1228,11 +1228,11 @@
             "id": 124303364,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-22T17:16:21Z",
+            "last_commit": "2026-12-01T10:13:49Z",
             "open_issues": 261,
             "owner": "GoogleChromeLabs",
             "repo": "squoosh",
-            "stars": 26243,
+            "stars": 26249,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:10.097Z"
@@ -1534,7 +1534,7 @@
             "open_issues": 20,
             "owner": "songquanpeng",
             "repo": "go-file",
-            "stars": 1118,
+            "stars": 1116,
             "topics": [
               "file-share",
               "go-file",
@@ -1623,11 +1623,11 @@
             "id": 143975804,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-30T18:24:37Z",
-            "open_issues": 20,
+            "last_commit": "2026-12-01T22:39:30Z",
+            "open_issues": 17,
             "owner": "LycheeOrg",
             "repo": "Lychee",
-            "stars": 4341,
+            "stars": 4343,
             "topics": [
               "gallery",
               "hacktoberfest",
@@ -1763,7 +1763,7 @@
             "open_issues": 24,
             "owner": "cf-pages",
             "repo": "Telegraph-Image",
-            "stars": 4707,
+            "stars": 4706,
             "topics": [
               "cloudflare",
               "cloudflare-pages",
@@ -1817,7 +1817,7 @@
             "open_issues": 24,
             "owner": "cf-pages",
             "repo": "Telegraph-Image",
-            "stars": 4707,
+            "stars": 4706,
             "topics": [
               "cloudflare",
               "cloudflare-pages",
@@ -2298,7 +2298,7 @@
         {
           "node_type": "item",
           "title": "picgo-plugin-watermark-mrxn",
-          "description": "A plugin for advanced watermarking: full-image tiled rotation text watermark + spread-spectrum blind watermark. 【GUI v2.3.0+】 :white_check_mark: :white_check_mark:",
+          "description": "A plugin for advanced watermarking: full-image tiled rotation text watermark + spread-spectrum blind watermark. [GUI v2.3.0+] :white_check_mark: :white_check_mark:",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -2358,7 +2358,7 @@
             "open_issues": 1,
             "owner": "qazzxxx",
             "repo": "cloudimgs",
-            "stars": 1006,
+            "stars": 1005,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:10.097Z"
@@ -2533,6 +2533,53 @@
             "topics": []
           },
           "first_seen": "2026-11-02T16:29:22.588Z"
+        },
+        {
+          "node_type": "item",
+          "title": "picgo-plugin-tucang",
+          "description": "An uploader for Tucang free image hosting. Supports folder selection and sync-deleting the cloud image when removing it from the PicGo album. 图仓免费图床，支持上传文件夹选择与相册删除时同步删除云端图片。 :white_check_mark: :white_check_mark:",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "PicGo 上传插件：图仓（tucang.cc）免费图床，支持多文件夹下拉选择",
+            "homepage": null,
+            "id": 1439310552,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-11-30T18:31:15Z",
+            "open_issues": 0,
+            "owner": "nickbears",
+            "repo": "picgo-plugin-tucang",
+            "stars": 0,
+            "topics": []
+          },
+          "first_seen": "2026-12-02T03:24:47.826Z"
+        },
+        {
+          "node_type": "item",
+          "title": "picgo-plugin-notion-migrator",
+          "description": "A plugin for migrating images uploaded to Notion to your PicGo image host and switching the blocks to external links in place, freeing Notion storage. 把上传到 Notion 的图片迁移到 PicGo 图床，原地替换为外链，释放 Notion 存储空间。 [PicGo / PicGo-Core v3.0.0+] :white_check_mark: :white_check_mark:",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Move Notion-hosted images to your PicGo image host and free Notion file storage",
+            "homepage": "https://picgo.app",
+            "id": 1476359757,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-12-01T12:32:16Z",
+            "open_issues": 0,
+            "owner": "PicGo",
+            "repo": "picgo-plugin-notion-migrator",
+            "stars": 1,
+            "topics": [
+              "image-hosting",
+              "notion",
+              "picgo",
+              "picgo-plugin"
+            ]
+          },
+          "first_seen": "2026-12-02T03:24:47.826Z"
         }
       ],
       "title": ":rocket: Plugin for PicGo"
@@ -2626,7 +2673,7 @@
             "open_issues": 79,
             "owner": "renmu123",
             "repo": "obsidian-image-auto-upload-plugin",
-            "stars": 479,
+            "stars": 480,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:10.097Z"
@@ -2720,11 +2767,11 @@
             "id": 584656916,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T14:14:39Z",
-            "open_issues": 9,
+            "last_commit": "2026-12-01T13:08:50Z",
+            "open_issues": 10,
             "owner": "Kuingsmile",
             "repo": "PicList",
-            "stars": 3806,
+            "stars": 3808,
             "topics": [
               "alioss",
               "electron",
@@ -2766,7 +2813,7 @@
             "open_issues": 28,
             "owner": "PicGo",
             "repo": "flutter-picgo",
-            "stars": 486,
+            "stars": 485,
             "topics": [
               "aliyun-oss",
               "cos",
@@ -2828,7 +2875,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T19:39:50.841Z",
+    "last_updated": "2026-12-02T03:24:47.826Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome projects using PicGo.",
@@ -2836,18 +2883,18 @@
       "id": 165874757,
       "language": null,
       "license": "MIT",
-      "last_commit": "2026-11-02T09:29:37Z",
-      "open_issues": 2,
+      "last_commit": "2026-12-01T12:32:32Z",
+      "open_issues": 1,
       "owner": "PicGo",
       "repo": "Awesome-PicGo",
-      "stars": 1731,
+      "stars": 1730,
       "topics": [
         "awesome",
         "awesome-list",
         "picgo"
       ]
     },
-    "original_repository_sha": "77961b44f7e234cb2c08874914d88583e8b6e21b",
+    "original_repository_sha": "3f9071e6a5f6274618d060921e23ea75fffb9a20",
     "enhanced_repository": "enhansome/enhansome-Awesome-PicGo",
     "enhanced_repository_description": null,
     "title": "Awesome-PicGo with stars"
