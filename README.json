@@ -42,10 +42,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2022-12-08T16:19:20Z",
-            "open_issues": 17,
+            "open_issues": 16,
             "owner": "zWingz",
             "repo": "picgo-plugin-github-plus",
-            "stars": 105,
+            "stars": 106,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:10.097Z"
@@ -108,7 +108,7 @@
             "id": 174180374,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-10T11:46:45Z",
+            "last_commit": "2026-12-27T19:25:21Z",
             "open_issues": 0,
             "owner": "chengww5217",
             "repo": "picgo-plugin-qingstor-uploader",
@@ -293,7 +293,7 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2019-06-23T08:42:43Z",
-            "open_issues": 9,
+            "open_issues": 8,
             "owner": "lizhuangs",
             "repo": "picgo-plugin-gitee-uploader",
             "stars": 43,
@@ -648,7 +648,7 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-05-06T17:08:08Z",
-            "open_issues": 4,
+            "open_issues": 3,
             "owner": "imba97",
             "repo": "picgo-plugin-sftp-uploader",
             "stars": 26,
@@ -891,7 +891,7 @@
             "open_issues": 3,
             "owner": "fslongjin",
             "repo": "My-Easy-Pic-Bed",
-            "stars": 158,
+            "stars": 157,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:10.097Z"
@@ -937,7 +937,7 @@
             "open_issues": 5,
             "owner": "Redns",
             "repo": "North",
-            "stars": 146,
+            "stars": 147,
             "topics": [
               "blazor-server",
               "imagehost",
@@ -980,10 +980,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-04-05T05:21:46Z",
-            "open_issues": 177,
+            "open_issues": 176,
             "owner": "phachon",
             "repo": "mm-wiki",
-            "stars": 3779,
+            "stars": 3777,
             "topics": [
               "api-docs",
               "confluence",
@@ -1037,10 +1037,10 @@
             "language": "Blade",
             "license": "GPL-3.0",
             "last_commit": "2026-12-03T07:36:27Z",
-            "open_issues": 162,
+            "open_issues": 158,
             "owner": "lsky-org",
             "repo": "lsky-pro",
-            "stars": 4702,
+            "stars": 4698,
             "topics": [
               "cloud",
               "image-store",
@@ -1089,10 +1089,10 @@
             "language": "Blade",
             "license": "GPL-3.0",
             "last_commit": "2026-12-03T07:36:27Z",
-            "open_issues": 162,
+            "open_issues": 158,
             "owner": "lsky-org",
             "repo": "lsky-pro",
-            "stars": 4702,
+            "stars": 4698,
             "topics": [
               "cloud",
               "image-store",
@@ -1228,11 +1228,11 @@
             "id": 124303364,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T11:55:49Z",
-            "open_issues": 261,
+            "last_commit": "2026-12-15T13:55:01Z",
+            "open_issues": 264,
             "owner": "GoogleChromeLabs",
             "repo": "squoosh",
-            "stars": 26256,
+            "stars": 26353,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:10.097Z"
@@ -1270,11 +1270,11 @@
             "id": 230926110,
             "language": "HTML",
             "license": null,
-            "last_commit": "2026-04-30T05:32:55Z",
+            "last_commit": "2026-12-08T06:53:17Z",
             "open_issues": 12,
             "owner": "qkqpttgf",
             "repo": "OneManager-php",
-            "stars": 3772,
+            "stars": 3765,
             "topics": [
               "aliyun-fc",
               "baidu-cfc",
@@ -1479,10 +1479,10 @@
             "language": "Blade",
             "license": "GPL-3.0",
             "last_commit": "2026-12-03T07:36:27Z",
-            "open_issues": 162,
+            "open_issues": 158,
             "owner": "lsky-org",
             "repo": "lsky-pro",
-            "stars": 4702,
+            "stars": 4698,
             "topics": [
               "cloud",
               "image-store",
@@ -1531,10 +1531,10 @@
             "language": "HTML",
             "license": "MIT",
             "last_commit": "2025-11-20T00:31:17Z",
-            "open_issues": 20,
+            "open_issues": 21,
             "owner": "songquanpeng",
             "repo": "go-file",
-            "stars": 1117,
+            "stars": 1120,
             "topics": [
               "file-share",
               "go-file",
@@ -1623,11 +1623,11 @@
             "id": 143975804,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-12-02T18:09:39Z",
-            "open_issues": 18,
+            "last_commit": "2027-01-01T14:10:02Z",
+            "open_issues": 13,
             "owner": "LycheeOrg",
             "repo": "Lychee",
-            "stars": 4342,
+            "stars": 4366,
             "topics": [
               "gallery",
               "hacktoberfest",
@@ -1763,7 +1763,7 @@
             "open_issues": 24,
             "owner": "cf-pages",
             "repo": "Telegraph-Image",
-            "stars": 4708,
+            "stars": 4706,
             "topics": [
               "cloudflare",
               "cloudflare-pages",
@@ -1817,7 +1817,7 @@
             "open_issues": 24,
             "owner": "cf-pages",
             "repo": "Telegraph-Image",
-            "stars": 4708,
+            "stars": 4706,
             "topics": [
               "cloudflare",
               "cloudflare-pages",
@@ -2115,7 +2115,7 @@
             "open_issues": 1,
             "owner": "Yuri-NagaSaki",
             "repo": "ImageFlow",
-            "stars": 607,
+            "stars": 601,
             "topics": [
               "photos",
               "self-hosted"
@@ -2269,7 +2269,7 @@
             "open_issues": 12,
             "owner": "supine0703",
             "repo": "picgo-plugin-compress-next",
-            "stars": 38,
+            "stars": 39,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:10.097Z"
@@ -2355,10 +2355,10 @@
             "language": "JavaScript",
             "license": null,
             "last_commit": "2026-08-21T01:09:04Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "qazzxxx",
             "repo": "cloudimgs",
-            "stars": 1006,
+            "stars": 1002,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:10.097Z"
@@ -2505,7 +2505,7 @@
             "language": "TypeScript",
             "license": null,
             "last_commit": "2026-10-29T02:42:10Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "zhoucha",
             "repo": "picgo-plugin-bilibili-uploader",
             "stars": 0,
@@ -2546,7 +2546,7 @@
             "id": 1439310552,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T18:31:15Z",
+            "last_commit": "2026-12-15T23:05:58Z",
             "open_issues": 0,
             "owner": "nickbears",
             "repo": "picgo-plugin-tucang",
@@ -2691,10 +2691,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2024-11-28T05:52:51Z",
-            "open_issues": 79,
+            "open_issues": 80,
             "owner": "renmu123",
             "repo": "obsidian-image-auto-upload-plugin",
-            "stars": 480,
+            "stars": 484,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:10.097Z"
@@ -2752,6 +2752,27 @@
             ]
           },
           "first_seen": "2026-12-03T08:06:53.898Z"
+        },
+        {
+          "node_type": "item",
+          "title": "obsidian-plugin-picgo",
+          "description": "The official PicGo plugin for Obsidian. Automatically uploads images via PicGo Cloud, the PicGo app, or PicGo-Core, and publishes notes to PicGo Pages. Obsidian community plugin",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Official PicGo plugin for Obsidian: automatically upload images with PicGo Cloud, PicGo app, or PicGo-Core, and publish notes to PicGo Pages.",
+            "homepage": "https://picgo.app",
+            "id": 1490766648,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-12-19T05:49:51Z",
+            "open_issues": 0,
+            "owner": "PicGo",
+            "repo": "obsidian-plugin-picgo",
+            "stars": 2,
+            "topics": []
+          },
+          "first_seen": "2027-01-02T13:59:48.196Z"
         }
       ],
       "title": ":hammer_and_wrench: Plugin for Other APPs"
@@ -2818,11 +2839,11 @@
             "id": 584656916,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-03T06:38:36Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-25T16:00:32Z",
+            "open_issues": 14,
             "owner": "Kuingsmile",
             "repo": "PicList",
-            "stars": 3808,
+            "stars": 3821,
             "topics": [
               "alioss",
               "electron",
@@ -2861,7 +2882,7 @@
             "language": "Dart",
             "license": "MIT",
             "last_commit": "2021-06-03T06:21:52Z",
-            "open_issues": 28,
+            "open_issues": 25,
             "owner": "PicGo",
             "repo": "flutter-picgo",
             "stars": 485,
@@ -2900,7 +2921,7 @@
             "open_issues": 5,
             "owner": "Kuingsmile",
             "repo": "PicHoro",
-            "stars": 1017,
+            "stars": 1020,
             "topics": [
               "alist",
               "aliyun-oss",
@@ -2926,7 +2947,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T08:06:53.898Z",
+    "last_updated": "2027-01-02T13:59:48.196Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome projects using PicGo.",
@@ -2934,18 +2955,18 @@
       "id": 165874757,
       "language": null,
       "license": "MIT",
-      "last_commit": "2026-12-02T09:45:09Z",
+      "last_commit": "2026-12-19T02:12:20Z",
       "open_issues": 1,
       "owner": "PicGo",
       "repo": "Awesome-PicGo",
-      "stars": 1730,
+      "stars": 1736,
       "topics": [
         "awesome",
         "awesome-list",
         "picgo"
       ]
     },
-    "original_repository_sha": "d9b4e40494f9ab3c6bbd0832d050b806025af6e3",
+    "original_repository_sha": "c6e1dce0737ca8d8f55ae86bd467bb26ea22bc31",
     "enhanced_repository": "enhansome/enhansome-Awesome-PicGo",
     "enhanced_repository_description": null,
     "title": "Awesome-PicGo with stars"
